@@ -4,27 +4,39 @@
   "items": [
     {
       "tldr": "Mistral released 'Crashtral', an AI model trained on physics simulations — not language — that predicts full vehicle crash trajectories in seconds.",
-      "tldr_zh": "Mistral发布了一个不懂语言的AI模型"Crashtral"——它学的是物理模拟数据，能在几秒内预测车辆碰撞的完整轨迹。",
-      "tags": ["AI", "physics", "product-strategy"],
+      "tldr_zh": "Mistral发布了一个不懂语言的AI模型「Crashtral」——它学的是物理模拟数据，能在几秒内预测车辆碰撞的完整轨迹。",
+      "tags": [
+        "AI",
+        "physics",
+        "product-strategy"
+      ],
       "source": "Semafor",
       "take": "While everyone's competing to build the smartest language model, someone quietly changed the game. Is real competitive advantage winning on a rival's battlefield, or redefining the battlefield entirely?",
-      "take_zh": "当所有人都在卷"谁的语言模型更聪明"时，有人悄悄换了赛道。真正的竞争优势，是在别人定义的战场上赢，还是重新定义战场？"
+      "take_zh": "当所有人都在卷「谁的语言模型更聪明」时，有人悄悄换了赛道。真正的竞争优势，是在别人定义的战场上赢，还是重新定义战场？"
     },
     {
       "tldr": "DeepSeek's new policy: if a model matches the best in cyberattack or bioweapon capabilities, it won't be released as open source.",
       "tldr_zh": "DeepSeek发布新政策：如果模型在网络攻击、生化威胁等领域能力达到业界最强，将不再开源发布。",
-      "tags": ["AI", "open-source", "ethics"],
+      "tags": [
+        "AI",
+        "open-source",
+        "ethics"
+      ],
       "source": "Bloomberg",
       "take": "A company built on 'open source' starts closing its doors. Is 'the stronger it gets, the more closed it becomes' a safety argument — or a business argument wearing safety's clothes?",
-      "take_zh": "一个靠"开源"起家的公司开始关门——"越强越封闭"到底是安全逻辑，还是商业逻辑披着安全的外衣？"
+      "take_zh": "一个靠「开源」起家的公司开始关门——「越强越封闭」到底是安全逻辑，还是商业逻辑披着安全的外衣？"
     },
     {
       "tldr": "Google DeepMind's AI agents independently proved a 42-year-old math conjecture about number theory patterns that human mathematicians couldn't crack.",
       "tldr_zh": "Google DeepMind的AI agents独立证明了一个悬而未决42年的数学猜想——关于特定数论模式出现频率的预测，人类数学家几十年没搞定。",
-      "tags": ["AI", "mathematics", "epistemology"],
+      "tags": [
+        "AI",
+        "mathematics",
+        "epistemology"
+      ],
       "source": "DeepMind",
       "take": "AI solved a problem humans couldn't for 42 years. But if you can't understand the proof, can you really say the problem is 'solved'? Is knowledge about the answer, or the understanding?",
-      "take_zh": "AI解决了人类42年没解的问题。但如果你不理解证明过程，你敢说"问题被解决了"吗？知识的本质是答案，还是理解？"
+      "take_zh": "AI解决了人类42年没解的问题。但如果你不理解证明过程，你敢说「问题被解决了」吗？知识的本质是答案，还是理解？"
     }
   ]
 }
