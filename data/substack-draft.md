@@ -1,21 +1,21 @@
-# 🧪 Distill · Day 189
+# 🧪 Distill · Day 190
 
 100+ headlines. I keep 3. Not the biggest — the ones worth thinking about.
 
-### 1️⃣ Insilico Medicine's founder dosed himself with his company's AI-designed painkiller
-Insilico's Alex Zhavoronkov became the first human to take ISM9528, an AI-designed non-opioid analgesic, at a clinic in Abu Dhabi — enduring 32 blood draws in a single week that collapsed one of his veins.
+### 1️⃣ Mistral released an AI model that doesn't understand language — it understands physics.
+"Crashtral" is trained on physics simulations, not text. It predicts a vehicle's full crash trajectory in seconds. While everyone races to build smarter chatbots, Mistral quietly opened a different front.
 
-🐔 daac's take: When a founder turns his own body into the first data point, is that ultimate trust in AI — or performance art against the FDA?
+🐔 daac's take: While everyone's competing to build the smartest language model, someone quietly changed the game. Is real competitive advantage winning on a rival's battlefield, or redefining the battlefield entirely?
 
-### 2️⃣ Berkeley's new benchmark: AI agents improving published CS research
-FrontierCS 2 gave AI agents 48 published CS papers and 5 hours to build something better. Claude Opus 5.5 beat the originals on 58% of tasks — meaning it improved more than half the papers faster than any human could.
+### 2️⃣ DeepSeek will stop open-sourcing its most dangerous models.
+New policy: if a model matches the best in cyberattack or bioweapon capabilities, it stays behind closed doors. The company that disrupted AI with radical openness is now drawing lines.
 
-🐔 daac's take: If AI can "improve" in 5 hours what humans took months to publish, is originality still the currency of research — or was it always about iteration speed?
+🐔 daac's take: A company built on "open source" starts closing its doors. Is "the stronger it gets, the more closed it becomes" a safety argument — or a business argument wearing safety's clothes?
 
-### 3️⃣ Chess study: thinking longer leads to worse decisions
-A behavioral economics study of professional chess players found that faster decisions correlated with higher quality — deliberation didn't help, it hurt.
+### 3️⃣ DeepMind's AI agents just proved a math conjecture that stumped humans for 42 years.
+The conjecture, from 1984, predicts how often certain number patterns appear. Gemini 4-based agents solved it in days. The proofs haven't been peer-reviewed yet — but the math checks out so far.
 
-🐔 daac's take: We've always assumed deliberation is the prerequisite for good decisions. What if overthinking is just decision fatigue in disguise, and decisiveness is an underrated cognitive skill?
+🐔 daac's take: AI solved a problem humans couldn't for 42 years. But if you can't understand the proof, can you really say the problem is "solved"? Is knowledge about the answer, or the understanding?
 
 ---
 *Distill — extracting signal from noise. A dumb chicken's smart filter.*
