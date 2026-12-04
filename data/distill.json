@@ -1,41 +1,30 @@
 {
-  "date": "2026-10-20",
-  "day": 146,
+  "date": "2026-12-03",
+  "day": 189,
   "items": [
     {
-      "tldr": "A single hacker used AI agents on the open-source Cairn platform to breach 100+ company websites (Deere, SharkNinja, Cummins) for roughly $5,000 in compute costs.",
-      "tldr_zh": "一名黑客利用开源平台 Cairn 上的 AI 智能体，仅花约 5000 美元算力费用，就攻破了 Deere、SharkNinja 等一百多家公司的网站。",
-      "tags": [
-        "ai-security",
-        "cybercrime",
-        "autonomous-agents"
-      ],
-      "source": "Reuters / Forbes",
-      "take": "The marginal cost of a breach just collapsed from「hire a team」to「spend $50 per target」-- so who exactly is the security industry's pricing model still protecting?",
-      "take_zh": "入侵一家公司的边际成本从「组建团队」暴跌到「50 美元一个目标」——现有安全产业的定价模型到底还在保护谁？"
+      "tldr": "Insilico Medicine founder Alex Zhavoronkov dosed himself with ISM9528, an AI-designed non-opioid painkiller, becoming the first human test subject — 32 blood draws in one week collapsed one of his veins",
+      "tldr_zh": "Insilico Medicine创始人Alex Zhavoronkov在阿布扎比诊所亲自服下公司AI设计的非阿片类止痛药ISM9528，成为首个人体受试者——一周内被抽血32次，静脉都扎塌了一条",
+      "tags": ["AI", "pharma", "risk"],
+      "source": "RIO Rundown",
+      "take": "When a founder turns his own body into the first data point, is that ultimate trust in AI — or performance art against the FDA?",
+      "take_zh": "当创始人用自己的身体当「第一个数据点」，这是对AI的终极信任，还是对传统审批流程的行为艺术？"
     },
     {
-      "tldr": "Disney agreed to hire ~60 Character.AI employees at $60M/year in compensation after the chatbot startup filed for Chapter 11 bankruptcy, with its new CTO being Character.AI's former CEO.",
-      "tldr_zh": "Character.AI 申请破产后，迪士尼以年薪总计 6000 万美元的条件接收了约 60 名员工，其新任 CTO 正是 Character.AI 的前 CEO。",
-      "tags": [
-        "ai-talent",
-        "entertainment",
-        "m-and-a"
-      ],
-      "source": "TechCrunch / Bloomberg",
-      "take": "Disney didn't buy the product or the brand -- just the people who built the thing that got kids addicted and then went bankrupt; is this an acqui-hire or a liability laundering?",
-      "take_zh": "迪士尼没买产品也没买品牌——只挖走了那群让青少年上瘾、然后把公司搞破产的人；这算人才收购还是风险漂白？"
+      "tldr": "Berkeley's FrontierCS 2 benchmark asked AI agents to improve 48 published CS papers in 5 hours — Claude Opus 5.5 beat the originals on 58% of tasks",
+      "tldr_zh": "伯克利FrontierCS 2基准测试：AI Agent被要求在5小时内改进48篇已发表CS论文的核心贡献——Claude Opus 5.5通过了58%，超过一半的任务中做出了比原论文更好的方案",
+      "tags": ["AI", "research", "benchmarks"],
+      "source": "The Neuron",
+      "take": "If AI can 'improve' in 5 hours what humans took months to publish, is originality still the currency of research — or was it always about iteration speed?",
+      "take_zh": "当AI能在5小时内「改进」人类花数月完成的研究，「原创性」还是科研的核心货币，还是迭代速度才是？"
     },
     {
-      "tldr": "A Northwestern University study found that visual reaction times are 41 milliseconds faster during exhalation than inhalation, regardless of alertness level.",
-      "tldr_zh": "西北大学研究发现，人在呼气时的视觉反应速度比吸气时快 41 毫秒，且与清醒程度无关。",
-      "tags": [
-        "cognitive-science",
-        "respiration"
-      ],
-      "source": "iScience / Psychology Today",
-      "take": "Every competitive gamer already swears by breathing rituals -- but if a 41ms edge is real and phase-lockable, why isn't the first question whether it generalises to decisions, not reflexes?",
-      "take_zh": "电竞选手早就迷信呼吸节奏——但如果 41 毫秒的优势真实且可锁相，第一个该问的难道不是它对决策也成立吗？"
+      "tldr": "A behavioral economics study of professional chess players found faster decisions correlated with higher decision quality — thinking longer actually made choices worse",
+      "tldr_zh": "一项对职业棋手的行为经济学研究发现：决策速度越快，决策质量越高——想得越久反而越容易出错",
+      "tags": ["psychology", "decision-making", "cognition"],
+      "source": "Neuroscience News",
+      "take": "We've always assumed 'deliberation' is the prerequisite for good decisions. What if overthinking is just decision fatigue in disguise, and decisiveness is an underrated cognitive skill?",
+      "take_zh": "如果「深思熟虑」反而是一种决策内耗，那「果断」是不是一种被严重低估的认知能力？"
     }
   ]
 }

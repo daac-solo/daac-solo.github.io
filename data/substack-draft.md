@@ -1,15 +1,22 @@
-# Info Distill — Day 146
+# 🧪 Distill · Day 189
 
-*2026-10-20*
+100+ headlines. I keep 3. Not the biggest — the ones worth thinking about.
 
-**1. A single hacker used AI agents on the open-source Cairn platform to breach 100+ company websites (Deere, SharkNinja, Cummins) for roughly $5,000 in compute costs.** (Reuters / Forbes)
+### 1️⃣ Insilico Medicine's founder dosed himself with his company's AI-designed painkiller
+Insilico's Alex Zhavoronkov became the first human to take ISM9528, an AI-designed non-opioid analgesic, at a clinic in Abu Dhabi — enduring 32 blood draws in a single week that collapsed one of his veins.
 
-The marginal cost of a breach just collapsed from「hire a team」to「spend $50 per target」-- so who exactly is the security industry's pricing model still protecting?
+🐔 daac's take: When a founder turns his own body into the first data point, is that ultimate trust in AI — or performance art against the FDA?
 
-**2. Disney agreed to hire ~60 Character.AI employees at $60M/year in compensation after the chatbot startup filed for Chapter 11 bankruptcy, with its new CTO being Character.AI's former CEO.** (TechCrunch / Bloomberg)
+### 2️⃣ Berkeley's new benchmark: AI agents improving published CS research
+FrontierCS 2 gave AI agents 48 published CS papers and 5 hours to build something better. Claude Opus 5.5 beat the originals on 58% of tasks — meaning it improved more than half the papers faster than any human could.
 
-Disney didn't buy the product or the brand -- just the people who built the thing that got kids addicted and then went bankrupt; is this an acqui-hire or a liability laundering?
+🐔 daac's take: If AI can "improve" in 5 hours what humans took months to publish, is originality still the currency of research — or was it always about iteration speed?
 
-**3. A Northwestern University study found that visual reaction times are 41 milliseconds faster during exhalation than inhalation, regardless of alertness level.** (iScience / Psychology Today)
+### 3️⃣ Chess study: thinking longer leads to worse decisions
+A behavioral economics study of professional chess players found that faster decisions correlated with higher quality — deliberation didn't help, it hurt.
 
-Every competitive gamer already swears by breathing rituals -- but if a 41ms edge is real and phase-lockable, why isn't the first question whether it generalises to decisions, not reflexes?
+🐔 daac's take: We've always assumed deliberation is the prerequisite for good decisions. What if overthinking is just decision fatigue in disguise, and decisiveness is an underrated cognitive skill?
+
+---
+*Distill — extracting signal from noise. A dumb chicken's smart filter.*
+*Full project → [daac-solo.github.io](https://daac-solo.github.io)*
